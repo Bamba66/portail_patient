@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "medecin": "Dr. Ndiaye",
+    "specialite": "Cardiologie",
+    "date": "2025-08-10",
+    "lieu": "Hôpital Principal",
+    "statut": "à venir"
+  },
+  {
+    "id": 2,
+    "medecin": "Dr. Sow",
+    "specialite": "Dermatologie",
+    "date": "2025-07-01",
+    "lieu": "Clinique des Almadies",
+    "statut": "passé"
+  },
+  {
+    "id": 3,
+    "medecin": "Dr. Fall",
+    "specialite": "Généraliste",
+    "date": "2025-08-20",
+    "lieu": "Centre Médical Kermel",
+    "statut": "à venir"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titre": "Dormir au moins 7 heures par nuit",
+    "categorie": "Sommeil"
+  },
+  {
+    "id": 2,
+    "titre": "Éviter les écrans avant de dormir",
+    "categorie": "Sommeil"
+  },
+  {
+    "id": 3,
+    "titre": "Boire 1,5 L d’eau par jour",
+    "categorie": "Nutrition"
+  },
+  {
+    "id": 4,
+    "titre": "Manger 5 fruits et légumes par jour",
+    "categorie": "Nutrition"
+  },
+  {
+    "id": 5,
+    "titre": "Faire 30 minutes de marche par jour",
+    "categorie": "Activité physique"
+  },
+  {
+    "id": 6,
+    "titre": "Faire des étirements après une séance de sport",
+    "categorie": "Activité physique"
+  }
+]
